@@ -1,14 +1,19 @@
 
+// 1. Dark Mode and Light Mode
 const themeBtn = document.getElementById("themeBtn");
 
 themeBtn.addEventListener("click", function () {
     document.body.classList.toggle("dark");
 
-    themeBtn.textContent =
-        document.body.classList.contains("dark")
-        ? "Light Mode" : "Dark Mode";
+    if (document.body.classList.contains("dark")) {
+        themeBtn.textContent = "Light Mode";
+    } else {
+        themeBtn.textContent = "Dark Mode";
+    }
 });
 
+
+// 2. Email Validation
 const form = document.getElementById("contactForm");
 
 form.addEventListener("submit", function (event) {
@@ -29,15 +34,23 @@ form.addEventListener("submit", function (event) {
     }
 });
 
+
+// 3. Back to Top Button
 const topBtn = document.getElementById("backToTop");
 
 window.addEventListener("scroll", function () {
-    topBtn.style.display =
-        window.scrollY > 250 ? "block" : "none";
+    if (window.scrollY > 250) {
+        topBtn.style.display = "block";
+    } else {
+        topBtn.style.display = "none";
+    }
 });
 
 topBtn.addEventListener("click", function () {
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
 });
 
 
