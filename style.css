@@ -159,3 +159,37 @@ footer {
         font-size: 24px;
     }
 }
+
+/* Dark Mode */
+
+body.dark {
+    background-color: #1e1e2f;
+    color: white;
+}
+
+body.dark header {
+    background-color: #111122;
+    color: white;
+}
+
+body.dark section {
+    background-color: #2d2d44;
+    color: white;
+}
+
+body.dark article {
+    background-color: #383850;
+    color: white;
+}
+
+body.dark h2,
+body.dark h3 {
+    color: #d6b3ff;
+}
+
+body.dark footer {
+    background-color: #111122;
+    color: white;
+}
+
+
